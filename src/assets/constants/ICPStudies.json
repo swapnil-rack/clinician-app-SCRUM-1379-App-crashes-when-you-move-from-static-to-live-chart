@@ -1,0 +1,37 @@
+{
+    "headOrientation": [
+        {
+            "headPosition": {
+                "coding": {
+                    "code": "Head Upright"
+                }
+            },
+            "averageMeanICP": 10.7,
+            "averageMwa": 6.6,
+            "scanscount": 48
+        },
+        {
+            "headPosition": {
+                "coding": {
+                    "code": "Head Down"
+                }
+            },
+            "averageMeanICP": 10.6,
+            "averageMwa": 6.5,
+            "scanscount": 48
+        }
+    ],
+    "timeOfDay": [
+        {
+            "time": "day",
+            "averageMeanICP": 8.7,
+            "averageMwa": 6.8
+        },
+        {
+            "time": "night",
+            "averageMeanICP": 10.6,
+            "averageMwa": 6.2
+        }
+    ],
+    "totalMeasurements": 96
+}
